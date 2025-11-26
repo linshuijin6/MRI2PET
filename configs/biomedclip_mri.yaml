@@ -1,0 +1,44 @@
+model:
+  classnames: ["CN", "MCI", "AD"]
+  prompt_groups: 4
+  slice_axis: axial
+  slices_per_batch: 16
+  ctx_init: "an mri scan of"
+  image_size: 224
+
+data:
+  train:
+    json: ./train_data_with_description.json
+    cache_dir: /mnt/nfsdata/nfsdata/linshuijin/PET2MRI.CoOp/cached_npys
+    batch_size: 2
+    num_workers: 4
+    shuffle: true
+  val:
+    json: ./val_data_with_description.json
+    cache_dir: /mnt/nfsdata/nfsdata/linshuijin/PET2MRI.CoOp/cached_npys
+    batch_size: 2
+    num_workers: 4
+    shuffle: false
+
+training:
+  epochs: 50
+  lambda_ce: 1.0
+  amp: false
+  seed: 42
+  output_dir: ./ckpt/biomedclip_mri
+
+log:
+  save_every: 10
+
+optimizer:
+  lr: 2.0e-4
+  weight_decay: 1.0e-5
+
+scheduler:
+  t_max: 50
+  eta_min: 1.0e-6
+
+attributes:
+  keys: ["mmse", "cdr", "faq", "gdscale", "npiq"]
+  normalization_method: none
+  stats_path: ./norm_stats.json

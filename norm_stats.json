@@ -1,0 +1,47 @@
+{
+  "mmse": {
+    "method": "minmax_percentile",
+    "p_lo": 19.0,
+    "p_hi": 30.0,
+    "min": 18.0,
+    "max": 30.0,
+    "mean": 26.540071487426758,
+    "std": 3.1254966259002686
+  },
+  "cdr": {
+    "method": "minmax_percentile",
+    "p_lo": 0.0,
+    "p_hi": 1.0,
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.3403109908103943,
+    "std": 0.35931140184402466
+  },
+  "faq": {
+    "method": "minmax_percentile",
+    "p_lo": 0.0,
+    "p_hi": 24.0,
+    "min": 0.0,
+    "max": 24.0,
+    "mean": 6.279306411743164,
+    "std": 6.931766033172607
+  },
+  "gdscale": {
+    "method": "minmax_percentile",
+    "p_lo": 0.0,
+    "p_hi": 5.0,
+    "min": 0.0,
+    "max": 6.0,
+    "mean": 1.682416319847107,
+    "std": 1.6609004735946655
+  },
+  "npiq": {
+    "method": "minmax_percentile",
+    "p_lo": 0.0,
+    "p_hi": 7.644999999999982,
+    "min": 0.0,
+    "max": 24.0,
+    "mean": 2.241626739501953,
+    "std": 2.0520124435424805
+  }
+}
